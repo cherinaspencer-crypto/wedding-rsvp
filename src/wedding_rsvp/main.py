@@ -5,7 +5,7 @@ app = FastAPI(title="Wedding RSVP Form")
 
 rsvp_responses = []
 
-@app.get("/")
+@app.get("/", response_class=HTMLResponse)
 def home():
     return """
     <html>
